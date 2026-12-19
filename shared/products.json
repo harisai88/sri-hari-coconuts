@@ -1,0 +1,16 @@
+[
+{"name":"Dry Coconut","category":"coco","emoji":"🥥","description":"For offering to God and pooja","items":["Dry Coconut (Kobbari)","Coconut Pieces & Copra","Coconut Oil"]},
+{"name":"Oils","category":"oil","emoji":"🛢️","description":"Pure oils for cooking and lamps","items":["Coconut Oil","Deepam Oil","Sesame Oil"]},
+{"name":"Pure Ghee","category":"oil","emoji":"🧈","description":"For pooja, homam and cooking","items":["Cow Ghee","Pure Ghee","Pooja Purpose Ghee"]},
+{"name":"Camphor (Karpooram)","category":"inc","emoji":"🔥","description":"For aarti, fragrant and pure","items":["Pacha Karpooram","Edible Karpooram","Pooja Karpooram"]},
+{"name":"Agarbatti","category":"inc","emoji":"🌸","description":"Popular brands in the market","items":["Ashika","Cycle","Mangaldeep","Bitco","Ambica Darbar Batti","Zed Black","Hem"]},
+{"name":"Dhoop & Sambrani","category":"inc","emoji":"☁️","description":"Fragrant smoke for the home","items":["Dhoop Cups","Scented Dhoop","Dhoop Sticks","Cone Dhoops","Sambrani","Guggulam"]},
+{"name":"Sacred Pooja Powders","category":"pooja","emoji":"🔴","description":"Kumkum, Pasupu & Chandanam","items":["Kumkum","Turmeric (Pasupu)","Sandalwood Powder"]},
+{"name":"Pooja Wicks","category":"pooja","emoji":"🕯️","description":"Ready-made wicks for lamps","items":["Kunda Wicks","Kumba Wicks","Akanda Wicks","Cotton Wicks","Thick Wicks","Thin Wicks"]},
+{"name":"Pooja Lamps & Diyas","category":"pooja","emoji":"🪔","description":"Vilakku and diyas","items":["Brass Lamps","Silver Lamps","Matti Diyas (Clay)"]},
+{"name":"Idols & Photo Frames","category":"pooja","emoji":"🛕","description":"Gods and goddesses","items":[]},
+{"name":"Pooja Samagri","category":"pooja","emoji":"🌾","description":"Traditional items for pooja","items":["Navadhanyalu (Nine Grains)","Nallanuvvulu (Black Sesame)","Vakkalu (Areca Nuts)","Pasupu Kommulu (Turmeric Roots)","Dry Dates (Kharjuram)"]},
+{"name":"Rudraksha & Malas","category":"pooja","emoji":"📿","description":"For japa, deeksha and wear","items":["Shiva Mala & Essentials","Ayyappa Swami Mala & Essentials","Venkateswara Swami Mala & Essentials","Bhavani Mala & Essentials"]},
+{"name":"Eating Essentials","category":"eat","emoji":"🍽️","description":"For functions and daily use","items":["Disposable Glasses","Plates","Breakfast Plates","Disposable Cups","Spoons"]},
+{"name":"Festival & Wedding Kits","category":"pooja","emoji":"🎁","description":"Complete packs on order","items":[]}
+]

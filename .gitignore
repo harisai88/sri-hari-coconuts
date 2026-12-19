@@ -1,0 +1,21 @@
+node_modules
+dist
+preview
+server/data
+.env
+
+# Protect environment secrets everywhere
+**/.env
+**/.env.*
+!.env.example
+
+# Protect local databases and uploaded data
+server/data/
+
+# Protect environment secrets everywhere
+**/.env
+**/.env.*
+!.env.example
+
+# Protect local databases and uploaded data
+server/data/
